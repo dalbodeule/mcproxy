@@ -9,7 +9,7 @@ require (
 	github.com/jackc/pgx/v5 v5.11.0 // PostgreSQL driver core
 	github.com/joho/godotenv v1.3.0
 	github.com/oschwald/geoip2-golang v1.13.0 // GeoIP reader
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/robinbraemer/event v0.1.1
 	go.minekube.com/common v0.4.0
 	go.minekube.com/gate v0.74.41
@@ -75,7 +75,7 @@ require (
 	golang.org/x/exp v0.0.0-20260611194520-c48552f49976 // indirect
 	golang.org/x/mod v0.42.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
